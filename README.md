@@ -1,4 +1,4 @@
-\# WPScanner (wpsc)
+# WPScanner (wpsc)
 
 
 
@@ -6,7 +6,7 @@ Fast Windows TCP port scanner written in Go, designed for clean CLI execution an
 
 
 
-\## Installation
+## Installation
 
 
 
